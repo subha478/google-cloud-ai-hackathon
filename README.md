@@ -1,18 +1,18 @@
 # Google Cloud AI Hackathon
 
-Week 1 learning tasks and baseline results for AI and Data Intelligence.
+**Week 1 – Baseline Assessment & Learning Tasks**
 
 ## Student Details
 - Department: Artificial Intelligence and Data Science
 - Year: II
 - Challenge: Google Cloud AI Hackathon
-- Week: 1
 
-## Week 1 Activities
-- [ ] Baseline assessment
-- [ ] Python, Jupyter and Git setup
-- [ ] Variables and data types
-- [ ] Input and output
+## Week 1 Tasks
+- [ ] Baseline logic assessment
+- [ ] Data literacy assessment
+- [ ] Python environment setup
+- [ ] Git installation and verification
+- [ ] Python fundamentals
 - [ ] Conditional statements and loops
 - [ ] Record baseline results
 
@@ -22,5 +22,30 @@ Week 1 learning tasks and baseline results for AI and Data Intelligence.
 - Git
 - GitHub
 
+## Folder Structure
+```text
+Google-Cloud-AI-Hackathon/
+├── baseline/
+│   ├── baseline_results.md
+│   ├── baseline_logic.py
+│   ├── baseline_data_literacy.py
+│   ├── day3_basics.py
+│   └── day4_exercises.py
+├── screenshots/
+└── test.py
+```
+
 ## Baseline Results
-Will be updated after completing the baseline assessment.
+- 5 Logic exercises completed.
+- 5 Data Literacy exercises completed.
+- Python fundamentals practised.
+- 5 Conditional and Loop exercises completed.
+
+## Learning Outcomes
+- Improved basic Python programming skills.
+- Practised logical problem-solving.
+- Gained experience with Git and GitHub.
+
+---
+
+**Week 1 – Completed**
