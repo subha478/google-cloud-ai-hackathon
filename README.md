@@ -18,7 +18,7 @@ Week 1 learning tasks and baseline results for AI and Data Intelligence.
 
 ## Tools Used
 - Python
-- Jupyter Notebook
+- VS Code
 - Git
 - GitHub
 
